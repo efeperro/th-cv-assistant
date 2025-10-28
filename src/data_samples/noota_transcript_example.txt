@@ -1,0 +1,6 @@
+Consultor: ¿Cuáles fueron tus principales logros en el último año?
+Candidato: Lideré el lanzamiento de un dashboard en tiempo real que redujo el tiempo de análisis en un 30%.
+Consultor: ¿Cómo gestionaste al equipo?
+Candidato: Coordiné a 6 personas entre data y diseño, implementando dailies y OKRs trimestrales.
+Consultor: ¿Hay métricas de impacto del producto?
+Candidato: El churn se redujo del 6% al 4.2% tras las mejoras en la experiencia.

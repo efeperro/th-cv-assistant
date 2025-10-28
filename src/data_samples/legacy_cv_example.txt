@@ -1,0 +1,22 @@
+Jane Doe
+Madrid, España
+jane.doe@example.com | +34 600 123 456 | https://www.linkedin.com/in/jane-doe-th
+
+SUMMARY
+Profesional con 8 años en producto digital liderando lanzamientos B2B.
+
+EXPERIENCE
+Senior Product Manager - Acme Analytics (2021 - Present)
+- Definición de roadmap SaaS con enfoque en autoservicio
+- Coordinación de equipo multidisciplinar
+
+Product Owner - Beta Labs (2017 - 2021)
+- Implementación de métricas north-star y OKRs
+- Mejora de conversión trial→pago en 12%
+
+EDUCATION
+MBA, IE Business School, 2016
+Ingeniería Industrial, UPM, 2012
+
+SKILLS
+Product discovery, Métricas, Roadmapping, Inglés C1

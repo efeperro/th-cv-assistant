@@ -1,0 +1,106 @@
+body {
+  font-family: "Times New Roman", Times, serif !important;
+  color: #222;
+  line-height: 1.45;
+  margin: 0;
+  padding: 2rem;
+  background-color: #ffffff;
+}
+
+.th-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.th-header-left {
+  flex: 1 1 auto;
+}
+
+.th-header-left h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.th-header-left p {
+  margin: 0.2rem 0;
+  color: #444;
+}
+
+.th-contact a {
+  color: #005a9c;
+  text-decoration: none;
+}
+
+.th-contact {
+  white-space: nowrap;
+  overflow: visible;
+}
+
+.th-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+}
+
+.th-muted {
+  color: #555555;
+}
+
+.th-logo-wrap {
+  min-width: 160px;
+  text-align: right;
+}
+
+.th-logo {
+  max-width: 180px;
+  height: auto;
+}
+
+h1, h2, h3, h4 {
+  color: #000000 !important;
+  margin-bottom: 0.4em;
+}
+
+h2 {
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 0.2em;
+  margin-top: 1.4em;
+}
+
+p {
+  margin-top: 0.4em;
+  margin-bottom: 0.6em;
+}
+
+ul {
+  margin-top: 0.3em;
+  margin-bottom: 0.6em;
+  padding-left: 1.2em;
+}
+
+.th-info-list {
+  list-style: disc;
+  margin-left: 1.2em;
+  margin-top: 0.4em;
+}
+
+blockquote {
+  border-left: 4px solid #005a9c;
+  padding-left: 1em;
+  color: #444;
+  font-style: italic;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.2em 0.6em;
+  margin: 0.2em 0.3em;
+  background-color: #eef5fb;
+  border-radius: 999px;
+  color: #005a9c;
+  font-size: 0.85em;
+}

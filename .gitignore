@@ -1,0 +1,39 @@
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+
+# Environment and config
+.env
+.env.local
+
+# Streamlit
+.streamlit/
+
+# VSCode / IDE
+.vscode/
+.idea/
+
+# Local storage repository for generated CVs
+_repo/
+
+# Generated exports
+exports/
+output/
+
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+# PDF artifacts
+*.pdf
+
+# Logs
+logs/
+*.log

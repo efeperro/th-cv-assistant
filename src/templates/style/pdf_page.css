@@ -1,0 +1,28 @@
+@page {
+  size: A4;
+  margin: 2cm;
+}
+
+body {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  color: #222;
+  font-size: 11pt;
+}
+
+h1, h2, h3 {
+  color: #005a9c;
+}
+
+ul {
+  margin-top: 0.4em;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table th, table td {
+  border: 1px solid #e0e0e0;
+  padding: 0.3em 0.4em;
+}

@@ -1,0 +1,19 @@
+Profile URL: https://www.linkedin.com/in/jane-doe-th
+Email: jane.doe@example.com
+Headline: Senior Product Manager | SaaS | Data-Driven Growth
+
+Experience
+Title: Senior Product Manager
+Company Name: Acme Analytics
+Dates Employed: Jan 2021 – Present
+Description:
+- Led roadmap for analytics suite
+- Increased NPS by 18 puntos con mejoras de onboarding
+
+Education
+School: Universidad Complutense
+Degree Name: Licenciatura en ADE
+Graduation Year: 2014
+
+Skills
+Product Strategy, Agile, OKRs, SQL
